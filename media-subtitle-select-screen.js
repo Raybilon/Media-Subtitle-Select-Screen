@@ -200,7 +200,9 @@ function setupForceJump() {
             console.log("MATCH FOUND:", match);
 
             let panoIndex = null;
-
+            
+        // change the subtitle and panoIndex here
+        
             if (subtitle === "onebr") panoIndex = 0;
             if (subtitle === "twobr") panoIndex = 6;
             if (subtitle === "threebr") panoIndex = 19;
